@@ -123,5 +123,4 @@
     .hero__pillars li + li { padding-left: 0; border-left: 0; }
   }
 
-  .placeholder { min-height: 40vh; }
 }

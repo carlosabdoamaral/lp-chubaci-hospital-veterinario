@@ -11,7 +11,8 @@ const sharpBand = { left: 500, top: 0, width: 1560, height: 1440 };
 
 const photos = [
   { src: 'nd.jpg', name: 'recepcao', widths: [640, 1280, 1920] },
-  { src: 'nd-1.jpg', name: 'fachada', crop: sharpBand, widths: [640, 1100, 1560] },
+  // A fachada tem uma cruz luminosa "24h" no alto à direita: recorte remove, pois o horário não está confirmado.
+  { src: 'nd-1.jpg', name: 'fachada', crop: { left: 500, top: 0, width: 1300, height: 1440 }, widths: [640, 1100, 1300] },
   { src: 'nd-2.jpg', name: 'letreiro', crop: sharpBand, widths: [640, 1100] },
   { src: 'nd-4.jpg', name: 'cuidado', crop: sharpBand, widths: [640, 1100] },
   { src: 'katia.png', name: 'dra-katia', widths: [500], flatten: '#8d8f90' },
