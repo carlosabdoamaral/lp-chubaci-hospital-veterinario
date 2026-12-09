@@ -84,7 +84,7 @@
     object-position: 38% 50%;
     transform: scale(var(--arch-scale, 1));
   }
-  .hero__media .seal { left: clamp(-56px, -4vw, -24px); bottom: 12%; }
+  .hero__media .seal { right: clamp(-40px, -2.5vw, -16px); top: 6%; }
 
   .hero__pillars {
     display: grid;
@@ -113,7 +113,7 @@
     .hero__grid { grid-template-columns: 1fr; }
     .hero__media { justify-self: stretch; max-width: none; }
     .hero__arch { height: auto; min-height: 0; aspect-ratio: 5 / 4; border-radius: 999px 999px var(--r-lg) var(--r-lg); }
-    .hero__media .seal { left: auto; right: 16px; bottom: -36px; }
+    .hero__media .seal { top: auto; right: 16px; bottom: -36px; }
   }
   @media (max-width: 640px) {
     .hero__arch { aspect-ratio: 4 / 4.2; }

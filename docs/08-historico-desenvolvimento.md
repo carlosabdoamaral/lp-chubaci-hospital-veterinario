@@ -15,3 +15,10 @@ Repositório público criado. Fotos baixadas e otimizadas (AVIF, WebP, JPG). Fon
   - A foto da mulher com filhote aparece como detalhe na internação, com texto alternativo neutro e sem legenda que identifique a pessoa.
   - Números da trajetória atribuídos à ND Mais.
 - Verificado no navegador em 1440 px e 375 px, sem rolagem horizontal e sem erros no console.
+
+## 09/12/2026, Marcos D e E (animações, responsividade e revisões)
+- Animações novas: gato desenhado em linha, fotos da internação e da Dra. Kátia reveladas por máscara. Selo do hero movido para o canto superior direito (colidia com o título em 1280 px).
+- Fontes Fraunces recortadas (latin, eixos fixos): de 270 KB para 71 KB. Fallbacks ajustados para evitar deslocamento.
+- Revisão de fatos: créditos e alt da fachada como "imagem de divulgação" (pode ser renderização), números da trajetória atribuídos à Dra. Kátia como na fonte, frases sobre exames e equipe suavizadas, resposta de urgência deixa claro que o telefone é da clínica Rio Tavares.
+- Revisão de acessibilidade: nomes acessíveis no celular, contraste do manifesto e do texto sobre a fachada, acordeão oculto de verdade quando fechado, página utilizável sem JavaScript, aviso de nova aba, alvos de toque de 44 px, menu modal deixando o resto inerte.
+- Lighthouse mobile local: performance 98, acessibilidade 100, boas práticas 100. SEO baixo de propósito (noindex de demonstração).

@@ -4,14 +4,14 @@
   @font-face {
     font-family: "Fraunces";
     src: url("../fonts/fraunces.woff2") format("woff2");
-    font-weight: 300 700;
+    font-weight: 300 600;
     font-style: normal;
     font-display: swap;
   }
   @font-face {
     font-family: "Fraunces";
     src: url("../fonts/fraunces-italic.woff2") format("woff2");
-    font-weight: 300 700;
+    font-weight: 300 600;
     font-style: italic;
     font-display: swap;
   }
@@ -22,6 +22,10 @@
     font-style: normal;
     font-display: swap;
   }
+
+  /* Fallbacks ajustados para reduzir deslocamento na troca de fonte */
+  @font-face { font-family: "Fraunces Fallback"; src: local("Georgia"); size-adjust: 104%; ascent-override: 92%; descent-override: 24%; }
+  @font-face { font-family: "Figtree Fallback"; src: local("Arial"); size-adjust: 96%; ascent-override: 98%; descent-override: 26%; }
 
   :root {
     /* Cor: arquitetura do hospital + logo oficial (ver docs/02) */
@@ -39,8 +43,8 @@
     --c-line-light: rgb(245 241 234 / 0.18);
 
     /* Tipografia */
-    --ff-display: "Fraunces", "Iowan Old Style", Georgia, serif;
-    --ff-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --ff-display: "Fraunces", "Fraunces Fallback", Georgia, serif;
+    --ff-body: "Figtree", "Figtree Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
     --fs-display: clamp(2.75rem, 1.4rem + 6.2vw, 6.25rem);
     --fs-h2: clamp(2rem, 1.3rem + 3.2vw, 3.6rem);
     --fs-h3: clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem);

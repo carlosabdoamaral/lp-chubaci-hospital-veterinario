@@ -36,6 +36,28 @@
     }
     .js [data-seal].is-in { opacity: 1; transform: none; }
 
+
+    /* Gato desenhado em linha */
+    .js [data-draw] path, .js [data-draw] circle { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2200ms var(--ease-in-out); }
+    .js [data-draw].is-in path, .js [data-draw].is-in circle { stroke-dashoffset: 0; }
+
+    /* Fotos de seção revelam por máscara */
+    .js .stay__media[data-reveal], .js .team__photos[data-reveal] { opacity: 1; transform: none; }
+    .js .stay__media[data-reveal] .stay__img:first-child,
+    .js .team__photos[data-reveal] .team__portrait {
+      clip-path: inset(0 0 100% 0);
+      transition: clip-path 1300ms var(--ease-in-out);
+    }
+    .js .stay__media.is-in .stay__img:first-child,
+    .js .team__photos.is-in .team__portrait { clip-path: inset(0 0 0 0); }
+    .js .stay__media[data-reveal] .stay__img--small,
+    .js .team__photos[data-reveal] .team__sign {
+      opacity: 0; transform: scale(0.8);
+      transition: opacity 700ms var(--ease-out) 700ms, transform 900ms var(--ease-out) 700ms;
+    }
+    .js .stay__media.is-in .stay__img--small,
+    .js .team__photos.is-in .team__sign { opacity: 1; transform: none; }
+
     .site-header { animation: header-in 900ms var(--ease-out) 300ms both; }
     @keyframes header-in { from { opacity: 0; transform: translateY(-12px); } }
   }

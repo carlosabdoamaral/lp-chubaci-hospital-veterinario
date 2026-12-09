@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Chubaci Hospital Veterinário | Lagoa da Conceição">
-  <meta property="og:description" content="Internação com você ao lado do seu pet. Hospital veterinário na Lagoa da Conceição, Florianópolis.">
+  <meta property="og:description" content="Internação com espaço para você ficar ao lado do seu pet. Hospital veterinário na Lagoa da Conceição, Florianópolis.">
   <meta property="og:image" content="assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -23,6 +23,7 @@
   <link rel="manifest" href="site.webmanifest">
 
   <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" type="image/avif"
         imagesrcset="assets/img/recepcao-640.avif 640w, assets/img/recepcao-1280.avif 1280w, assets/img/recepcao-1920.avif 1920w"
@@ -64,14 +65,14 @@
     <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M6.6 3.5h2.7l1.4 4-2 1.4a11 11 0 0 0 6.4 6.4l1.4-2 4 1.4v2.7a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="6.2" cy="10" rx="1.9" ry="2.4"/><ellipse cx="10" cy="6.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="6.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="10" rx="1.9" ry="2.4"/><path d="M12.2 11.2c2.6 0 5 3.6 5 5.6 0 1.6-1.2 2.4-2.6 2.4-1 0-1.6-.5-2.4-.5s-1.4.5-2.4.5c-1.4 0-2.6-.8-2.6-2.4 0-2 2.4-5.6 5-5.6z"/></g></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="6.2" cy="10" rx="1.9" ry="2.4"/><ellipse cx="10" cy="6.4" rx="1.9" ry="2.5"/><ellipse cx="14.4" cy="6.4" rx="1.9" ry="2.5"/><ellipse cx="18" cy="10" rx="1.9" ry="2.4"/><path d="M12.2 11.2c2.6 0 5 3.6 5 5.6 0 1.6-1.2 2.4-2.6 2.4-1 0-1.6-.5-2.4-.5s-1.4.5-2.4.5c-1.4 0-2.6-.8-2.6-2.4 0-2 2.4-5.6 5-5.6z" pathLength="1"/></g></symbol>
   </svg>
 
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <div class="demo-bar" role="note">
+  <aside class="demo-bar" aria-label="Aviso de demonstração">
     Demonstração de página do hospital. <strong>Não é o site oficial.</strong>
-  </div>
+  </aside>
 
   <header class="site-header" data-header>
     <div class="site-header__inner container">
@@ -84,11 +85,11 @@
       </a>
 
       <div class="site-header__actions">
-        <a class="btn btn--primary btn--sm site-header__wa" data-wa href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener">
+        <a class="btn btn--primary btn--sm site-header__wa" data-wa aria-label="Falar no WhatsApp (abre em nova aba)" href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener">
           <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
           <span>WhatsApp</span>
-        </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
+        <span class="sr-only"> (abre em nova aba)</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-open aria-label="Abrir menu">
           <span class="menu-toggle__label">Menu</span>
           <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
         </button>
@@ -106,21 +107,21 @@
       </div>
       <nav aria-label="Seções da página">
         <ol class="menu__list" role="list">
-          <li><a href="#internacao" data-menu-link><span>01</span>Internação com acompanhante</a></li>
-          <li><a href="#cuidados" data-menu-link><span>02</span>Cuidados do hospital</a></li>
-          <li><a href="#diagnostico" data-menu-link><span>03</span>Diagnóstico no local</a></li>
-          <li><a href="#gatos" data-menu-link><span>04</span>Para gatos</a></li>
-          <li><a href="#quem-cuida" data-menu-link><span>05</span>Quem cuida</a></li>
-          <li><a href="#onde-fica" data-menu-link><span>06</span>Onde fica</a></li>
-          <li><a href="#duvidas" data-menu-link><span>07</span>Dúvidas</a></li>
+          <li><a href="#internacao" data-menu-link><span aria-hidden="true">01</span>Internação com acompanhante</a></li>
+          <li><a href="#cuidados" data-menu-link><span aria-hidden="true">02</span>Cuidados do hospital</a></li>
+          <li><a href="#diagnostico" data-menu-link><span aria-hidden="true">03</span>Exames na estrutura</a></li>
+          <li><a href="#gatos" data-menu-link><span aria-hidden="true">04</span>Para gatos</a></li>
+          <li><a href="#quem-cuida" data-menu-link><span aria-hidden="true">05</span>Quem cuida</a></li>
+          <li><a href="#onde-fica" data-menu-link><span aria-hidden="true">06</span>Onde fica</a></li>
+          <li><a href="#duvidas" data-menu-link><span aria-hidden="true">07</span>Dúvidas</a></li>
         </ol>
       </nav>
       <div class="menu__foot">
         <address>Av. Afonso Delambert Neto, 556<br>Lagoa da Conceição, Florianópolis</address>
         <div class="menu__actions">
-          <a class="btn btn--light" data-wa href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
+          <a class="btn btn--light" data-wa href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp<span class="sr-only"> (abre em nova aba)</span></a>
           <a class="btn btn--ghost-light" href="tel:+554837337770"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Ligar</a>
-          <a class="btn btn--ghost-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Rota</a>
+          <a class="btn btn--ghost-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Rota<span class="sr-only"> (abre em nova aba)</span></a>
         </div>
       </div>
     </div>
@@ -137,12 +138,12 @@
             <span class="line">veterinário na</span>
             <span class="line"><em>Lagoa da Conceição</em></span>
           </h1>
-          <p class="hero__lead" data-reveal>Internação com você ao lado do seu pet.</p>
+          <p class="hero__lead" data-reveal>Internação com espaço para você ficar ao lado do seu pet.</p>
           <div class="hero__ctas" data-reveal>
             <a class="btn btn--primary" data-wa href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
               Falar no WhatsApp
-            </a>
+            <span class="sr-only"> (abre em nova aba)</span></a>
             <a class="btn btn--ghost" href="#onde-fica">
               Ver como chegar
               <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
@@ -171,9 +172,9 @@
       </div>
 
       <ul class="hero__pillars container" role="list" data-reveal-group>
-        <li data-reveal><span class="hero__pillar-num">01</span>Internação com acompanhante</li>
-        <li data-reveal><span class="hero__pillar-num">02</span>Consultórios para felinos</li>
-        <li data-reveal><span class="hero__pillar-num">03</span>Diagnóstico no local</li>
+        <li data-reveal><span class="hero__pillar-num" aria-hidden="true">01</span>Internação com acompanhante</li>
+        <li data-reveal><span class="hero__pillar-num" aria-hidden="true">02</span>Consultórios para felinos</li>
+        <li data-reveal><span class="hero__pillar-num" aria-hidden="true">03</span>Exames na estrutura</li>
       </ul>
     </section>
 
@@ -224,7 +225,7 @@
           <p class="stay__note" data-reveal>Condições e horários de acompanhamento: consulte a equipe.</p>
           <a class="btn btn--light" data-reveal href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20saber%20como%20funciona%20a%20interna%C3%A7%C3%A3o%20com%20acompanhante%20no%20hospital%20da%20Lagoa." target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Perguntar sobre a internação
-          </a>
+          <span class="sr-only"> (abre em nova aba)</span></a>
         </div>
       </div>
     </section>
@@ -254,7 +255,7 @@
             <button class="care__btn" type="button" aria-expanded="false" aria-controls="care-3">
               <span class="care__num" aria-hidden="true">03</span><span class="care__name">Centro cirúrgico e internamento</span><span class="care__plus" aria-hidden="true"></span>
             </button>
-            <div class="care__panel" id="care-3"><div><div class="care__body"><p>Estrutura cirúrgica e clínica com alas de internamento, exames laboratoriais e equipe multidisciplinar de especialistas.</p></div></div></div>
+            <div class="care__panel" id="care-3"><div><div class="care__body"><p>Estrutura cirúrgica e clínica com alas de internamento e exames laboratoriais. Segundo o hospital, a equipe é multidisciplinar.</p></div></div></div>
           </li>
         </ul>
       </div>
@@ -266,20 +267,20 @@
         <div class="diag__head">
           <p class="eyebrow" data-reveal>03 · Diagnóstico</p>
           <h2 class="sec-title" id="diag-title" data-reveal style="margin-top: 18px">Exames no mesmo endereço <em>do atendimento</em></h2>
-          <p class="sec-text" data-reveal style="margin-top: 24px">Os equipamentos de diagnóstico fazem parte da estrutura do hospital. Assim, os exames acontecem no mesmo lugar em que o seu pet é atendido.</p>
+          <p class="sec-text" data-reveal style="margin-top: 24px">O hospital tem radiografia, ultrassonografia e os exames abaixo na própria estrutura.</p>
           <a class="btn btn--ghost" data-reveal style="margin-top: 32px" href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20exames%20no%20hospital%20da%20Lagoa." target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Perguntar sobre exames
-          </a>
+          <span class="sr-only"> (abre em nova aba)</span></a>
         </div>
         <div>
           <ul class="diag__list" role="list" data-reveal-group>
-            <li data-reveal><span>01</span>Radiografia</li>
-            <li data-reveal><span>02</span>Ultrassonografia</li>
-            <li data-reveal><span>03</span>Hemogasometria</li>
-            <li data-reveal><span>04</span>Hemograma completo</li>
-            <li data-reveal><span>05</span>Perfil bioquímico completo</li>
-            <li data-reveal><span>06</span>Exames laboratoriais</li>
-            <li data-reveal><span>07</span>Microscópio digital com visualização em vídeo</li>
+            <li data-reveal><span aria-hidden="true">01</span>Radiografia</li>
+            <li data-reveal><span aria-hidden="true">02</span>Ultrassonografia</li>
+            <li data-reveal><span aria-hidden="true">03</span>Hemogasometria</li>
+            <li data-reveal><span aria-hidden="true">04</span>Hemograma completo</li>
+            <li data-reveal><span aria-hidden="true">05</span>Perfil bioquímico completo</li>
+            <li data-reveal><span aria-hidden="true">06</span>Exames laboratoriais</li>
+            <li data-reveal><span aria-hidden="true">07</span>Microscópio digital com visualização em vídeo</li>
           </ul>
           <p class="team__source">Quais exames o seu pet precisa é uma decisão do médico veterinário, depois da avaliação.</p>
         </div>
@@ -289,14 +290,14 @@
     <!-- 6. Para gatos -->
     <section class="section cats" id="gatos" aria-labelledby="cats-title">
       <div class="container cats__grid">
-        <svg class="cats__art" viewBox="0 0 400 360" aria-hidden="true" data-draw>
-          <path d="M120 300c-30-10-48-40-44-78 4-36 30-62 62-70l-6-58 40 40c18-4 38-4 56 0l40-40-6 58c32 8 58 34 62 70 4 38-14 68-44 78"/>
-          <path d="M120 300c26 8 54 12 80 12s54-4 80-12"/>
-          <circle cx="160" cy="210" r="7"/><circle cx="240" cy="210" r="7"/>
-          <path d="M192 236l8 8 8-8"/>
-          <path d="M200 244v10c-6 8-16 8-22 2M200 254c6 8 16 8 22 2"/>
-          <path d="M130 232l-60-8M130 244l-58 10M270 232l60-8M270 244l58 10"/>
-          <path d="M290 300c40 0 64 14 64 34" />
+        <svg class="cats__art" viewBox="0 0 400 360" aria-hidden="true" data-draw pathLength="1">
+          <path d="M120 300c-30-10-48-40-44-78 4-36 30-62 62-70l-6-58 40 40c18-4 38-4 56 0l40-40-6 58c32 8 58 34 62 70 4 38-14 68-44 78" pathLength="1"/>
+          <path d="M120 300c26 8 54 12 80 12s54-4 80-12" pathLength="1"/>
+          <circle cx="160" cy="210" r="7" pathLength="1"/><circle cx="240" cy="210" r="7" pathLength="1"/>
+          <path d="M192 236l8 8 8-8" pathLength="1"/>
+          <path d="M200 244v10c-6 8-16 8-22 2M200 254c6 8 16 8 22 2" pathLength="1"/>
+          <path d="M130 232l-60-8M130 244l-58 10M270 232l60-8M270 244l58 10" pathLength="1"/>
+          <path d="M290 300c40 0 64 14 64 34" pathLength="1"/>
         </svg>
         <div>
           <div class="sec-head" style="margin-bottom: 0">
@@ -306,7 +307,7 @@
           <p class="sec-text" data-reveal style="margin-top: 24px">Gatos costumam estranhar ambientes novos, cheiros e barulhos. Por isso o hospital tem consultórios exclusivos para felinos, com manejo cat friendly. Os cães contam com uma estrutura dedicada a eles.</p>
           <a class="btn btn--primary" data-reveal href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20saber%20como%20%C3%A9%20o%20atendimento%20para%20gatos%20no%20hospital%20da%20Lagoa." target="_blank" rel="noopener">
             <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Perguntar sobre gatos
-          </a>
+          <span class="sr-only"> (abre em nova aba)</span></a>
         </div>
       </div>
     </section>
@@ -338,11 +339,11 @@
             <h2 class="sec-title" id="team-title" data-reveal>Dra. Kátia <em>Chubaci</em></h2>
             <p class="sec-text" data-reveal>Médica veterinária.</p>
           </div>
-          <p class="sec-text" data-reveal style="margin-top: 24px">A Dra. Kátia inaugurou o hospital em 8 de dezembro de 2026, na Lagoa da Conceição. Ela descreve o hospital como a continuidade do trabalho que as clínicas Chubaci fazem há mais de 20 anos. A história da marca vem da medicina veterinária social, com apoio a ONGs e protetores independentes. Agora, o mesmo cuidado ganha estrutura hospitalar.</p>
+          <p class="sec-text" data-reveal style="margin-top: 24px">A Dra. Kátia inaugurou o hospital em 8 de dezembro de 2026, na Lagoa da Conceição. Ela descreve o hospital como a continuidade do trabalho que as clínicas Chubaci fazem há mais de 20 anos. A Dra. Kátia é reconhecida pela medicina veterinária social, com apoio a ONGs e protetores independentes. Agora, o mesmo cuidado ganha estrutura hospitalar.</p>
           <ul class="team__stats" role="list" data-reveal-group>
-            <li data-reveal><strong data-count="30" data-suffix="+">30+</strong><span>anos de atuação na medicina veterinária</span></li>
+            <li data-reveal><strong data-count="30" data-suffix="+">30+</strong><span>anos de atuação em saúde pública e bem-estar animal</span></li>
             <li data-reveal><strong data-count="20" data-suffix="+">20+</strong><span>anos das clínicas Chubaci</span></li>
-            <li data-reveal><strong data-count="295">295</strong><span>municípios catarinenses percorridos com as clínicas e unidades móveis como o CastraBus</span></li>
+            <li data-reveal><strong data-count="295">295</strong><span>municípios catarinenses que a Dra. Kátia já percorreu, com as clínicas e unidades móveis como o CastraBus</span></li>
             <li data-reveal><strong>IPA</strong><span>fundadora do Instituto de Proteção Animal</span></li>
           </ul>
           <p class="team__source">Fonte: ND Mais, 08/12/2026.</p>
@@ -374,7 +375,7 @@
           <source type="image/avif" srcset="assets/img/fachada-640.avif 640w, assets/img/fachada-1100.avif 1100w, assets/img/fachada-1300.avif 1300w" sizes="100vw">
           <source type="image/webp" srcset="assets/img/fachada-640.webp 640w, assets/img/fachada-1100.webp 1100w, assets/img/fachada-1300.webp 1300w" sizes="100vw">
           <img src="assets/img/fachada-1100.jpg" width="1100" height="1218" loading="lazy" decoding="async"
-               alt="Fachada do hospital à noite, em verde-escuro e madeira, com o letreiro Chubaci Hospital Veterinário iluminado e silhuetas de cão e gato na parede.">
+               alt="Imagem de divulgação da fachada do hospital à noite, em verde-escuro e madeira, com o letreiro Chubaci Hospital Veterinário iluminado e silhuetas de cão e gato na parede.">
         </picture>
         <div class="where__over container">
           <p class="eyebrow" data-reveal>06 · Onde fica</p>
@@ -386,14 +387,14 @@
           <h3>Endereço</h3>
           <address>Av. Afonso Delambert Neto, 556<br>Lagoa da Conceição, Florianópolis/SC<br>CEP 88062-010</address>
           <div class="where__actions">
-            <a class="btn btn--light" href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Ver rota</a>
+            <a class="btn btn--light" href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Ver rota<span class="sr-only"> (abre em nova aba)</span></a>
           </div>
         </div>
         <div data-reveal>
           <h3>Horário</h3>
           <p>Horário de atendimento: confirme pelo WhatsApp.</p>
           <div class="where__actions">
-            <a class="btn btn--ghost-light" href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20confirmar%20o%20hor%C3%A1rio%20de%20atendimento%20do%20hospital%20na%20Lagoa." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Confirmar horário</a>
+            <a class="btn btn--ghost-light" href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20confirmar%20o%20hor%C3%A1rio%20de%20atendimento%20do%20hospital%20na%20Lagoa." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Confirmar horário<span class="sr-only"> (abre em nova aba)</span></a>
           </div>
         </div>
         <div data-reveal>
@@ -420,23 +421,23 @@
         <div class="faq__list" data-reveal>
           <details>
             <summary>Qual o horário?</summary>
-            <p>O horário de atendimento do hospital ainda não foi publicado. Antes de vir, <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20confirmar%20o%20hor%C3%A1rio%20de%20atendimento%20do%20hospital%20na%20Lagoa." target="_blank" rel="noopener">confirme pelo WhatsApp</a>.</p>
+            <p>O horário de atendimento do hospital ainda não foi publicado. Antes de vir, <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20confirmar%20o%20hor%C3%A1rio%20de%20atendimento%20do%20hospital%20na%20Lagoa." target="_blank" rel="noopener">confirme pelo WhatsApp<span class="sr-only"> (abre em nova aba)</span></a>.</p>
           </details>
           <details>
             <summary>Atende urgência?</summary>
-            <p>Ainda não temos a informação publicada sobre atendimento de urgência sem agendamento. Antes de sair de casa, <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20atendimento%20de%20urg%C3%AAncia.%20O%20hospital%20da%20Lagoa%20pode%20atender%3F" target="_blank" rel="noopener">fale pelo WhatsApp</a> ou <a href="tel:+554837337770">ligue para (48) 3733-7770</a>. Se for urgente, prefira ligar.</p>
+            <p>Ainda não temos a informação publicada sobre atendimento de urgência sem agendamento. Antes de sair de casa, <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20preciso%20de%20orienta%C3%A7%C3%A3o%20sobre%20um%20atendimento%20de%20urg%C3%AAncia.%20O%20hospital%20da%20Lagoa%20pode%20atender%3F" target="_blank" rel="noopener">fale pelo WhatsApp<span class="sr-only"> (abre em nova aba)</span></a> ou ligue para a clínica Chubaci Rio Tavares, <a href="tel:+554837337770">(48) 3733-7770</a>, contato provisório desta demonstração.</p>
           </details>
           <details>
             <summary>Posso acompanhar meu pet na internação?</summary>
-            <p>O hospital tem um espaço para o tutor permanecer ao lado do animal durante a recuperação. As condições e os horários de acompanhamento ainda não foram publicados. <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20saber%20como%20funciona%20o%20acompanhamento%20na%20interna%C3%A7%C3%A3o%20do%20hospital%20da%20Lagoa." target="_blank" rel="noopener">Pergunte pelo WhatsApp</a> como funciona no caso do seu pet.</p>
+            <p>O hospital tem um espaço para o tutor permanecer ao lado do animal durante a recuperação. As condições e os horários de acompanhamento ainda não foram publicados. <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20saber%20como%20funciona%20o%20acompanhamento%20na%20interna%C3%A7%C3%A3o%20do%20hospital%20da%20Lagoa." target="_blank" rel="noopener">Pergunte pelo WhatsApp<span class="sr-only"> (abre em nova aba)</span></a> como funciona no caso do seu pet.</p>
           </details>
           <details>
             <summary>Gatos são atendidos separados?</summary>
-            <p>Sim, em consultórios exclusivos para felinos, com manejo cat friendly. Os cães têm uma estrutura dedicada a eles. Outros detalhes podem ser <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20saber%20como%20%C3%A9%20o%20atendimento%20para%20gatos%20no%20hospital%20da%20Lagoa." target="_blank" rel="noopener">confirmados pelo WhatsApp</a>.</p>
+            <p>Sim, em consultórios exclusivos para felinos, com manejo cat friendly. Os cães têm uma estrutura dedicada a eles. Outros detalhes podem ser <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20saber%20como%20%C3%A9%20o%20atendimento%20para%20gatos%20no%20hospital%20da%20Lagoa." target="_blank" rel="noopener">confirmados pelo WhatsApp<span class="sr-only"> (abre em nova aba)</span></a>.</p>
           </details>
           <details>
             <summary>Como chegar?</summary>
-            <p>O hospital fica na Av. Afonso Delambert Neto, 556, Lagoa da Conceição, Florianópolis, CEP 88062-010. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener">Ver rota no Google Maps</a>.</p>
+            <p>O hospital fica na Av. Afonso Delambert Neto, 556, Lagoa da Conceição, Florianópolis, CEP 88062-010. <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener">Ver rota no Google Maps<span class="sr-only"> (abre em nova aba)</span></a>.</p>
           </details>
         </div>
       </div>
@@ -449,9 +450,9 @@
         <h2 class="final__title" id="final-title" data-reveal style="margin-top: 24px">O hospital abriu. <em>A gente está ao seu lado.</em></h2>
         <p class="sec-text" data-reveal>Aberto desde 8 de dezembro de 2026, na Lagoa da Conceição. Fale com a gente, ligue ou trace a rota.</p>
         <div class="final__actions" data-reveal>
-          <a class="btn btn--primary" href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Falar no WhatsApp</a>
+          <a class="btn btn--primary" href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Falar no WhatsApp<span class="sr-only"> (abre em nova aba)</span></a>
           <a class="btn btn--ghost-light" href="tel:+554837337770"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Ligar (48) 3733-7770</a>
-          <a class="btn btn--ghost-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Ver rota</a>
+          <a class="btn btn--ghost-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Ver rota<span class="sr-only"> (abre em nova aba)</span></a>
         </div>
         <p class="stay__note" style="margin-top: 24px">Contato provisório da clínica Chubaci Rio Tavares nesta demonstração.</p>
       </div>
@@ -462,7 +463,7 @@
     <div class="container">
       <div class="site-footer__grid">
         <div class="site-footer__brand">
-          <img src="assets/img/logo-chubaci.png" width="141" height="160" alt="Logo Chubaci" loading="lazy">
+          <picture><source srcset="assets/img/logo-chubaci.webp" type="image/webp"><img src="assets/img/logo-chubaci.png" width="141" height="160" alt="Logo Chubaci" loading="lazy"></picture>
           <p style="margin-top: 14px">Hospital Veterinário</p>
         </div>
         <div>
@@ -472,9 +473,9 @@
         <div>
           <h3>Contato provisório</h3>
           <ul role="list">
-            <li><a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener">WhatsApp (48) 99972-8555</a></li>
+            <li><a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener">WhatsApp (48) 99972-8555<span class="sr-only"> (abre em nova aba)</span></a></li>
             <li><a href="tel:+554837337770">Telefone (48) 3733-7770</a></li>
-            <li><a href="https://www.facebook.com/chubaciveterinaria" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.facebook.com/chubaciveterinaria" target="_blank" rel="noopener">Facebook<span class="sr-only"> (abre em nova aba)</span></a></li>
           </ul>
           <p class="stay__note">Números da clínica Chubaci Rio Tavares, usados nesta demonstração até o hospital informar os seus.</p>
         </div>
@@ -492,16 +493,16 @@
         </div>
       </div>
       <div class="site-footer__bottom">
-        <p>Responsável técnico e CRMV-SC: a informar pelo hospital.<br>Fotos: Divulgação/Chubaci Hospital Veterinário, via ND Mais. Retrato: chubaci.com.br.</p>
+        <p>Responsável técnico e CRMV-SC: a informar pelo hospital.<br>Imagens de divulgação: Chubaci Hospital Veterinário, via ND Mais. Retrato: chubaci.com.br.</p>
         <p>Página de demonstração, não oficial.<br>Desenvolvida por Carlos Amaral | Engenheiro de Software.</p>
       </div>
     </div>
   </footer>
 
   <nav class="contact-bar" aria-label="Contato rápido" data-contact-bar>
-    <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
+    <a href="https://wa.me/5548999728555?text=Ol%C3%A1%2C%20quero%20informa%C3%A7%C3%B5es%20sobre%20o%20hospital%20na%20Lagoa." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp<span class="sr-only"> (abre em nova aba)</span></a>
     <a href="tel:+554837337770"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Ligar</a>
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Rota</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-27.6045576,-48.4689798" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Rota<span class="sr-only"> (abre em nova aba)</span></a>
   </nav>
 </body>
 </html>

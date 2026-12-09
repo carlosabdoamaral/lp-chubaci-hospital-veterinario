@@ -14,6 +14,7 @@ export function initMenu() {
     openBtn.setAttribute('aria-expanded', 'true');
     document.body.style.overflow = 'hidden';
     document.querySelector('main').inert = true;
+    ['header.site-header', 'footer', '[data-contact-bar]'].forEach((q) => { const el = document.querySelector(q); if (el) el.inert = true; });
     closeBtn.focus();
   }
 
@@ -25,12 +26,17 @@ export function initMenu() {
     const hide = () => { menu.hidden = true; };
     if (reduce.matches) hide(); else setTimeout(hide, 700);
     if (restoreFocus) openBtn.focus();
+    ['header.site-header', 'footer', '[data-contact-bar]'].forEach((q) => { const el = document.querySelector(q); if (el) el.inert = false; });
   }
 
   openBtn.addEventListener('click', open);
   closeBtn.addEventListener('click', () => close());
   menu.querySelectorAll('[data-menu-link]').forEach((a) => {
-    a.addEventListener('click', () => close({ restoreFocus: false }));
+    a.addEventListener('click', () => {
+      close({ restoreFocus: false });
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { target.setAttribute('tabindex', '-1'); target.focus({ preventScroll: true }); }
+    });
   });
 
   menu.addEventListener('keydown', (e) => {

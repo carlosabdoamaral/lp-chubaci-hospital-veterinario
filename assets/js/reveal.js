@@ -1,6 +1,6 @@
 // Revela elementos uma vez, quando entram na tela.
 export function initReveal() {
-  const targets = document.querySelectorAll('[data-reveal], [data-split], [data-arch], [data-seal]');
+  const targets = document.querySelectorAll('[data-reveal], [data-split], [data-arch], [data-seal], [data-draw]');
 
   document.querySelectorAll('[data-reveal-group]').forEach((group) => {
     group.querySelectorAll('[data-reveal]').forEach((el, i) => {
